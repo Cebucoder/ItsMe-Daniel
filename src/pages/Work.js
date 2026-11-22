@@ -35,6 +35,7 @@ import tempimg from '../images/tempimg.png'
 import marajc from '../images/marajc.png'
 import templateventure from '../images/templateventure.png'
 import ipIntell from '../images/ipIntell.png'
+import workofhands from '../images/workofhands.png'
 
 
 
@@ -131,13 +132,43 @@ const Work = () => {
             <span className={category === "all" ? "curr_cat" : ""} onClick={() => toggleCategory("all")}>See All</span>
             <span className={category === "tls" ? "curr_cat" : ""} onClick={() => toggleCategory("tls")}>Tools</span>
             <span className={category === "fr_end" ? "curr_cat" : ""} onClick={() => toggleCategory("fr_end")}>Front End</span>
+            <span className={category === "wordpress" ? "curr_cat" : ""} onClick={() => toggleCategory("wordpress")}>WordPress</span>
             <span className={category === "gms" ? "curr_cat" : ""} onClick={() => toggleCategory("gms")}>Games</span>
          </div>
 
 
          {/* my project container */}
          <div className={`my-projectCont ${view === "grid" ? "sec_lay" : ""}`}>
+           {/* project 1 */}
+            <div className=" myproject fr_end wordpress">
+               <div className="ImgContainer">
+                  <img src={workofhands} alt="cebucoder project" />
+                  <div className="imgoverlay"></div>
+                  <div className="live-demo">
+                     <a href="https://welcome-limegreen-tapir-40.hostingersite.com/" target='blank'><button>Live Preview</button></a>
+                  </div>
+               </div>
 
+               <div className="proj-details">
+                  <small>Wordpress</small>
+                  <h1>Work of Hands</h1>
+                  <div className="hiding-later">
+                     {/* details */}
+                     <p>
+                        Work of Hands is a practice wordpress website to enhance my skill <span className="highlights">WordPress | Elementor</span></p>
+
+                     <span className="ide-use">
+                        <small><a href="#" onClick={(e) => e.preventDefault()} className="about-line">VS Code</a></small>
+                     </span>
+
+                     <span className="source-code-icon">
+                        <a href="https://welcome-limegreen-tapir-40.hostingersite.com/" target='blank'><ion-icon name="open-outline" title="Live Preview"></ion-icon></a>
+                        {/* <a href="javasx" target='blank'><ion-icon name="code-download-outline"></ion-icon></a> */}
+                     </span>
+                  </div>
+               </div>
+            </div>
+            {/* <project 1 */}
            {/* project 1 */}
             <div className=" myproject tls reverse">
                <div className="ImgContainer">
@@ -172,7 +203,7 @@ const Work = () => {
 
 
            {/* project 1 */}
-            <div className=" myproject fr_end">
+            <div className=" myproject fr_end wordpress">
                <div className="ImgContainer">
                   <img src={marajc} alt="cebucoder project" />
                   <div className="imgoverlay"></div>
@@ -203,7 +234,7 @@ const Work = () => {
             {/* <project 1 */}
 
             {/* project 1 */}
-            <div className=" myproject reverse fr_end">
+            <div className=" myproject reverse fr_end wordpress">
                <div className="ImgContainer">
                   <img src={templateventure} alt="cebucoder project" />
                   <div className="imgoverlay"></div>
@@ -234,7 +265,7 @@ const Work = () => {
             {/* <project 1 */}
 
            {/* project 1 */}
-            <div className=" myproject fr_end">
+            <div className=" myproject fr_end wordpress">
                <div className="ImgContainer">
                   <img src={tonette2} alt="cebucoder project" />
                   <div className="imgoverlay"></div>
