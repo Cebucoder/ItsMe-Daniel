@@ -1,9 +1,10 @@
 {
   "files": {
-    "main.css": "/ItsMe-Daniel/static/css/main.e81e3e93.css",
-    "main.js": "/ItsMe-Daniel/static/js/main.4343669d.js",
+    "main.css": "/ItsMe-Daniel/static/css/main.3e5222b7.css",
+    "main.js": "/ItsMe-Daniel/static/js/main.2f96260c.js",
     "static/js/787.1f11dfe9.chunk.js": "/ItsMe-Daniel/static/js/787.1f11dfe9.chunk.js",
     "static/media/tempgallventure.png": "/ItsMe-Daniel/static/media/tempgallventure.48bc14d3cd08c5a7d865.png",
+    "static/media/camilo.png": "/ItsMe-Daniel/static/media/camilo.c3c0200f54f159cbb932.png",
     "static/media/workofhands.png": "/ItsMe-Daniel/static/media/workofhands.e0eb625f93da9521239d.png",
     "static/media/coffe_shop.png": "/ItsMe-Daniel/static/media/coffe_shop.e87f01a4fad3ef699ea3.png",
     "static/media/tonette2.png": "/ItsMe-Daniel/static/media/tonette2.53624b54661a5fe4d112.png",
@@ -44,12 +45,12 @@
     "static/media/codit.png": "/ItsMe-Daniel/static/media/codit.1a64bdb7d1bee32eb1af.png",
     "static/media/taskidoLog.png": "/ItsMe-Daniel/static/media/taskidoLog.eb82b9bb51980977095b.png",
     "index.html": "/ItsMe-Daniel/index.html",
-    "main.e81e3e93.css.map": "/ItsMe-Daniel/static/css/main.e81e3e93.css.map",
-    "main.4343669d.js.map": "/ItsMe-Daniel/static/js/main.4343669d.js.map",
+    "main.3e5222b7.css.map": "/ItsMe-Daniel/static/css/main.3e5222b7.css.map",
+    "main.2f96260c.js.map": "/ItsMe-Daniel/static/js/main.2f96260c.js.map",
     "787.1f11dfe9.chunk.js.map": "/ItsMe-Daniel/static/js/787.1f11dfe9.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.e81e3e93.css",
-    "static/js/main.4343669d.js"
+    "static/css/main.3e5222b7.css",
+    "static/js/main.2f96260c.js"
   ]
 }
