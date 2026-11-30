@@ -36,6 +36,7 @@ import marajc from '../images/marajc.png'
 import templateventure from '../images/templateventure.png'
 import ipIntell from '../images/ipIntell.png'
 import workofhands from '../images/workofhands.png'
+import camilo from '../images/camilo.png'
 
 
 
@@ -133,12 +134,45 @@ const Work = () => {
             <span className={category === "tls" ? "curr_cat" : ""} onClick={() => toggleCategory("tls")}>Tools</span>
             <span className={category === "fr_end" ? "curr_cat" : ""} onClick={() => toggleCategory("fr_end")}>Front End</span>
             <span className={category === "wordpress" ? "curr_cat" : ""} onClick={() => toggleCategory("wordpress")}>WordPress</span>
+            <span className={category === "webflow" ? "curr_cat" : ""} onClick={() => toggleCategory("webflow")}>Webflow</span>
             <span className={category === "gms" ? "curr_cat" : ""} onClick={() => toggleCategory("gms")}>Games</span>
          </div>
 
 
          {/* my project container */}
          <div className={`my-projectCont ${view === "grid" ? "sec_lay" : ""}`}>
+
+                    {/* project 1 */}
+            <div className=" myproject fr_end webflow reverse">
+               <div className="ImgContainer">
+                  <img src={camilo} alt="cebucoder project" />
+                  <div className="imgoverlay"></div>
+                  <div className="live-demo">
+                     <a href="https://camilos-cf966d.webflow.io/" target='blank'><button>Live Preview</button></a>
+                  </div>
+               </div>
+
+               <div className="proj-details">
+                  <small>Webflow</small>
+                  <h1>Camilo</h1>
+                  <div className="hiding-later">
+                     {/* details */}
+                     <p>
+                        Camilo is a practice webflow website to enhance my skill <span className="highlights">Webflow</span></p>
+
+                     <span className="ide-use">
+                        <small><a href="#" onClick={(e) => e.preventDefault()} className="about-line">Webflow | CMS</a></small>
+                     </span>
+
+                     <span className="source-code-icon">
+                        <a href="https://camilos-cf966d.webflow.io/" target='blank'><ion-icon name="open-outline" title="Live Preview"></ion-icon></a>
+                        {/* <a href="javasx" target='blank'><ion-icon name="code-download-outline"></ion-icon></a> */}
+                     </span>
+                  </div>
+               </div>
+            </div>
+            {/* <project 1 */}
+
            {/* project 1 */}
             <div className=" myproject fr_end wordpress">
                <div className="ImgContainer">

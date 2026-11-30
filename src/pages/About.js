@@ -17,7 +17,8 @@ import {
   SiElementor,
   SiGooglegemini ,
   SiFilezilla ,
-  SiHostinger
+  SiHostinger,
+  SiWebflow 
 } from "react-icons/si";
 
 import { 
@@ -27,23 +28,34 @@ import {
 from "react-icons/bs";
 
 const languages = [
-  { name: "HTML", icon: <FaHtml5 />, className: "html" },
-  { name: "CSS", icon: <FaCss3Alt />, className: "css" },
-  { name: "jQuery", icon: <SiJquery />, className: "jquery" },
-  { name: "JavaScript", icon: <FaJs />, className: "javascript" },
-  { name: "Bootstrap", icon: <FaBootstrap />, className: "bootstrap" },
-  { name: "React", icon: <FaReact />, className: "react" },
-  { name: "Git", icon: <FaGitAlt />, className: "git" },
-  { name: "PHP", icon: <FaPhp />, className: "php" },
-  { name: "WordPress", icon: <FaWordpress />, className: "wordpress" },
-  { name: "Elementor", icon: <SiElementor />, className: "elementor" },
-  { name: "ChatGPT", icon: <BsOpenai />, className: "chatgpt" },
-  { name: "Claude", icon: <BsClaude  />, className: "claude" },
-  { name: "Gemini", icon: <SiGooglegemini  />, className: "gemini" },
-  { name: "cPanel", icon: <FaCpanel  />, className: "cpanel" },
-{ name: "FTP", icon: <SiFilezilla />, className: "ftp" },
-{ name: "Hostinger", icon: <SiHostinger />, className: "hostinger" },
+
+    { name: "HTML", icon: <FaHtml5 />, className: "html" },
+    { name: "CSS", icon: <FaCss3Alt />, className: "css" },
+    { name: "jQuery", icon: <SiJquery />, className: "jquery" },
+    { name: "JavaScript", icon: <FaJs />, className: "javascript" },
+    { name: "Bootstrap", icon: <FaBootstrap />, className: "bootstrap" },
+    { name: "React", icon: <FaReact />, className: "react" },
+    { name: "PHP", icon: <FaPhp />, className: "php" },
+
 ];
+
+const cmsTool = [
+    { name: "WordPress", icon: <FaWordpress />, className: "wordpress" },
+    { name: "Elementor", icon: <SiElementor />, className: "elementor" },
+    { name: "Webflow", icon: <SiWebflow  />, className: "webflow" },
+]
+
+const devTools = [
+    { name: "Git", icon: <FaGitAlt />, className: "git" },
+    { name: "cPanel", icon: <FaCpanel  />, className: "cpanel" },
+    { name: "FTP", icon: <SiFilezilla />, className: "ftp" },
+    { name: "Hostinger", icon: <SiHostinger />, className: "hostinger" },
+]
+const aiTools = [
+    { name: "ChatGPT", icon: <BsOpenai />, className: "chatgpt" },
+    { name: "Claude", icon: <BsClaude  />, className: "claude" },
+    { name: "Gemini", icon: <SiGooglegemini  />, className: "gemini" },
+]
 
 const About = () => {
     return (
@@ -82,6 +94,7 @@ const About = () => {
                         <span><div className="arrow"></div> WordPress</span>
                         <span><div className="arrow"></div> Elementor</span>
                     </div> */}
+                        <h2 className='my_lang_cat about-line'>Tech Stacks</h2>
                     <div className="mylang">
                         {languages.map((language) => (
                             <span className="lang-item" key={language.name}>
@@ -92,6 +105,43 @@ const About = () => {
                             </span>
                         ))}
                         </div>
+
+                        <h2 className='my_lang_cat about-line'>CMS/Builder</h2>
+                    <div className="mylang">
+                        {cmsTool.map((cmsTool) => (
+                            <span className="lang-item" key={cmsTool.name}>
+                            <span className={`lang-icon ${cmsTool.className}`}>
+                                {cmsTool.icon}
+                            </span>
+                            {cmsTool.name}
+                            </span>
+                        ))}
+                        </div>
+
+                         <h2 className='my_lang_cat about-line'>Ai Tools</h2>
+                    <div className="mylang">
+                        {aiTools.map((aiTools) => (
+                            <span className="lang-item" key={aiTools.name}>
+                            <span className={`lang-icon ${aiTools.className}`}>
+                                {aiTools.icon}
+                            </span>
+                            {aiTools.name}
+                            </span>
+                        ))}
+                        </div>
+
+                         <h2 className='my_lang_cat about-line'>Development & Hosting Tools.</h2>
+                    <div className="mylang">
+                        {devTools.map((devTools) => (
+                            <span className="lang-item" key={devTools.name}>
+                            <span className={`lang-icon ${devTools.className}`}>
+                                {devTools.icon}
+                            </span>
+                            {devTools.name}
+                            </span>
+                        ))}
+                        </div>
+
 
                 </div>
                 <div className="myimage">
@@ -124,3 +174,4 @@ const About = () => {
 }
 
 export default About;
+

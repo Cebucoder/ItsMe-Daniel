@@ -944,6 +944,13 @@ font-size: 30px !important;
 	text-align: right;
 }
 
+.my_lang_cat{
+	margin-top: 20px;
+	max-width: max-content;
+	font-family: monospace;
+}
+.mylang .lang-icon:hover .lang-item{color: #64ffda;}
+.mylang .lang-item:hover .lang-icon{color: #64ffda;}
 
 
 /* My contact */
