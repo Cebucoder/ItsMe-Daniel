@@ -154,8 +154,8 @@ const Work = () => {
                </div>
 
                <div className="proj-details">
-                  <small>Webflow</small>
-                  <h1>Camilo</h1>
+                  <small>WordPress</small>
+                  <h1>Master's Grill</h1>
                   <div className="hiding-later">
                      {/* details */}
                      <p>
