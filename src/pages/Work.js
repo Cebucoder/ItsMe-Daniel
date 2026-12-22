@@ -37,6 +37,7 @@ import templateventure from '../images/templateventure.png'
 import ipIntell from '../images/ipIntell.png'
 import workofhands from '../images/workofhands.png'
 import camilo from '../images/camilo.png'
+import mastergrill from '../images/mastergrill.png'
 
 
 
@@ -141,6 +142,38 @@ const Work = () => {
 
          {/* my project container */}
          <div className={`my-projectCont ${view === "grid" ? "sec_lay" : ""}`}>
+
+            {/* project 1 */}
+            <div className=" myproject fr_end wordpress">
+               <div className="ImgContainer">
+                  <img src={mastergrill} alt="cebucoder project" />
+                  <div className="imgoverlay"></div>
+                  <div className="live-demo">
+                     <a href="https://mastergrill1.templateventure.com/" target='blank'><button>Live Preview</button></a>
+                  </div>
+               </div>
+
+               <div className="proj-details">
+                  <small>Webflow</small>
+                  <h1>Camilo</h1>
+                  <div className="hiding-later">
+                     {/* details */}
+                     <p>
+                        Master's Grill  is a practice wordpress website to enhance my skill <span className="highlights">WordPress</span></p>
+
+                     <span className="ide-use">
+                        <small><a href="#" onClick={(e) => e.preventDefault()} className="about-line">Wordpress | CMS</a></small>
+                     </span>
+
+                     <span className="source-code-icon">
+                        <a href="https://mastergrill1.templateventure.com/" target='blank'><ion-icon name="open-outline" title="Live Preview"></ion-icon></a>
+                        {/* <a href="javasx" target='blank'><ion-icon name="code-download-outline"></ion-icon></a> */}
+                     </span>
+                  </div>
+               </div>
+            </div>
+            {/* <project 1 */}
+
 
                     {/* project 1 */}
             <div className=" myproject fr_end webflow reverse">
