@@ -1,13 +1,14 @@
 {
   "files": {
     "main.css": "/ItsMe-Daniel/static/css/main.3e5222b7.css",
-    "main.js": "/ItsMe-Daniel/static/js/main.2f96260c.js",
+    "main.js": "/ItsMe-Daniel/static/js/main.f460949b.js",
     "static/js/787.1f11dfe9.chunk.js": "/ItsMe-Daniel/static/js/787.1f11dfe9.chunk.js",
     "static/media/tempgallventure.png": "/ItsMe-Daniel/static/media/tempgallventure.48bc14d3cd08c5a7d865.png",
     "static/media/camilo.png": "/ItsMe-Daniel/static/media/camilo.c3c0200f54f159cbb932.png",
     "static/media/workofhands.png": "/ItsMe-Daniel/static/media/workofhands.e0eb625f93da9521239d.png",
     "static/media/coffe_shop.png": "/ItsMe-Daniel/static/media/coffe_shop.e87f01a4fad3ef699ea3.png",
     "static/media/tonette2.png": "/ItsMe-Daniel/static/media/tonette2.53624b54661a5fe4d112.png",
+    "static/media/mastergrill.png": "/ItsMe-Daniel/static/media/mastergrill.ac7057cf8d4ef74f4c27.png",
     "static/media/reva.png": "/ItsMe-Daniel/static/media/reva.52c14033af37f2efb826.png",
     "static/media/whois.png": "/ItsMe-Daniel/static/media/whois.08f041e8639f22ca6fa4.png",
     "static/media/marajc.png": "/ItsMe-Daniel/static/media/marajc.d8dce0410e796004358d.png",
@@ -46,11 +47,11 @@
     "static/media/taskidoLog.png": "/ItsMe-Daniel/static/media/taskidoLog.eb82b9bb51980977095b.png",
     "index.html": "/ItsMe-Daniel/index.html",
     "main.3e5222b7.css.map": "/ItsMe-Daniel/static/css/main.3e5222b7.css.map",
-    "main.2f96260c.js.map": "/ItsMe-Daniel/static/js/main.2f96260c.js.map",
+    "main.f460949b.js.map": "/ItsMe-Daniel/static/js/main.f460949b.js.map",
     "787.1f11dfe9.chunk.js.map": "/ItsMe-Daniel/static/js/787.1f11dfe9.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.3e5222b7.css",
-    "static/js/main.2f96260c.js"
+    "static/js/main.f460949b.js"
   ]
 }
